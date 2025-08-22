@@ -87,6 +87,20 @@ locals {
         ]
       }
 
+      asdf-aws-vault = {
+        description    = "aws-vault plugin for the asdf version manager"
+        homepage_url   = "https://github.com/asdf-vm/asdf"
+        default_branch = "main"
+        topics = [
+          "asdf-plugin",
+          "asdf",
+        ]
+        teams = [
+          "asdf-aws-vault",
+          "asdf-core",
+        ]
+      }
+
       asdf-bitwarden-secrets-manager = {
         description    = "asdf-bitwarden-secrets-manager for the asdf version manager"
         homepage_url   = "https://github.com/asdf-vm/asdf"
